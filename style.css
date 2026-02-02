@@ -1,0 +1,112 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    padding-top: 80px;
+    background: #f6f4f1;
+}
+
+/* HEADER */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: #0f0f0f;
+    color: #d4af37;
+    padding: 18px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    margin-left: 25px;
+    text-decoration: none;
+}
+
+/* CATEGORY BACKGROUNDS */
+.men-bg {
+    background: #ffffff;
+}
+
+.women-bg {
+    background: linear-gradient(135deg, #ffe4ec, #f7c6d9);
+}
+
+/* CATEGORY */
+.category {
+    padding: 80px 40px;
+}
+
+.category h2 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/* PRODUCTS */
+.products {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.product {
+    background: white;
+    width: 260px;
+    padding: 20px;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.product img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.price {
+    color: #d4af37;
+    font-weight: bold;
+}
+
+.product button {
+    width: 100%;
+    padding: 10px;
+    background: black;
+    color: #d4af37;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* FORM */
+.form-section {
+    padding: 40px;
+    background: white;
+}
+
+.pink-form {
+    background: #fff0f5;
+}
+
+form {
+    max-width: 400px;
+    margin: auto;
+}
+
+form input,
+form button {
+    width: 100%;
+    margin-top: 12px;
+    padding: 10px;
+}
+
+form button {
+    background: #25D366;
+    color: white;
+    border: none;
+    font-size: 16px;
+}
